@@ -1,4 +1,3 @@
-# Running Verse locally
 Verse uses environment variables to manage configuration variables and you need
 at least `SECRET_KEY` set (either explicitly or in `.env` file) to run it
 locally. Redis is used for both caching and Celery queue so it needs to be
