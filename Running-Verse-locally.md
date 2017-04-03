@@ -1,11 +1,17 @@
 ## Running Verse locally
-Verse is run in production with the help of `dokku`, `gunicorn` and
-`whitenoise`, which means it's Heroku/Foreman/Honcho (and Procfile in general)
-compatible:
+Verse uses environment variables to manage configuration variables and you need
+at least `SECRET_KEY` set (either explicitly or in `.env` file) to run it
+locally. Redis is used for both caching and Celery queue so it needs to be
+running in the background.
+
+It's run in production with the help of `dokku`, `gunicorn` and `whitenoise`,
+which means it's Heroku/Foreman/Honcho (and Procfile in general) compatible
+and can be run with one simple command of your choice:
 
 ```shell
-$ pip3 install -r requirements.txt
 $ export SECRET_KEY='...'
+$ pip3 install -r requirements.txt
+$ python verse/manage.py migrate
 $ heroku local web
 $ ...
 $ foreman start
@@ -14,15 +20,11 @@ $ honcho start
 $ ...
 ```
 
-It uses environment variables to manage configuration variables and you need
-at least `SECRET_KEY` set to run it locally. Redis (for caching and Celery) is
-also recommended but should't be required.
-
-You can also run it as a regular Django project:
+You can also run it as a regular Django project, via `manage.py runserver`:
 
 ```shell
-$ pip3 install -r requirements.txt
 $ export SECRET_KEY='...'
+$ pip3 install -r requirements.txt
 $ python verse/manage.py migrate
 $ python verse/manage.py runserver
 ```
