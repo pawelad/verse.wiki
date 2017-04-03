@@ -2,4 +2,8 @@
 - [[Available projects|Available projects]]
 - [[Running Verse locally|Running Verse locally]]
 
-[Verse](https://verse.pawelad.xyz/)
+<p align="center">
+    <a href="https://verse.pawelad.xyz/">Verse</a> | 
+    <a href="https://verse.pawelad.xyz/projects/">API</a> | 
+    <a href="https://verse.pawelad.xyz/docs/">Docs</a>
+</p>
