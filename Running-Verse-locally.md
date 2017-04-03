@@ -1,4 +1,4 @@
-## Running Verse locally
+# Running Verse locally
 Verse uses environment variables to manage configuration variables and you need
 at least `SECRET_KEY` set (either explicitly or in `.env` file) to run it
 locally. Redis is used for both caching and Celery queue so it needs to be
@@ -29,7 +29,7 @@ $ python verse/manage.py migrate
 $ python verse/manage.py runserver
 ```
 
-### Configuration
+## Configuration
 Verse uses `python-decouple` and `dj-database-url` to manage configuration
 variables. You can have a look at the settings file to see what values are
 configurable, but for reference here are the ones that I use locally:
