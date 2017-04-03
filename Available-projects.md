@@ -1,5 +1,3 @@
-# Available projects
-
 - [Python related](#python-related)
   - [Python](#python)
 ---
